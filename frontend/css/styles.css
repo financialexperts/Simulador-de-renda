@@ -41,35 +41,41 @@
   /* o selo de "escolhida" no quadrinho da opção (desenho já na cor final) */
   --badge-check:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath fill='none' stroke='%23151238' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round' d='M3.5 8.5l3 3L12.5 5'/%3E%3C/svg%3E");
 }
+/* Tema escuro: os mesmos tons do Sistema de Presença, os cinzas-grafite do
+   macOS (fundo quase preto, cartões em grafite, texto branco-gelo e cinzas
+   neutros), no lugar do azul-marinho. O verde da marca continua o mesmo; os
+   fundos suaves (selos, quadrinhos, anel de foco) são a própria cor
+   misturada no cartão. */
 [data-theme="dark"]{
-  --bg:#0F0C29;
-  --bg-grid:rgba(60,239,162,.05);
-  --surface:#1D1A43;
-  --surface-2:#171435;
-  --ink:#EDEDF7;
-  --ink-soft:#C7C5E0;
-  --muted:#9E9CB4;
-  --line:#2A2860;
-  --line-strong:#3B3878;
+  color-scheme:dark;
+  --bg:#111113;
+  --bg-grid:rgba(255,255,255,.035);
+  --surface:#1C1C1E;
+  --surface-2:#212123;
+  --ink:#F5F5F7;
+  --ink-soft:#C7C7CC;
+  --muted:#A1A1A6;
+  --line:#38383A;
+  --line-strong:#48484A;
   --accent:#3CEFA2;
   --accent-hover:#33CB8A;
   --accent-ink:#5FF5B7;
-  --accent-soft:#162E3B;
-  --accent-contrast:#0B0920;
-  --warm:#E39B57;
-  --warm-soft:#33251A;
-  --danger:#F08379;
+  --accent-soft:color-mix(in srgb,var(--accent) 16%,var(--surface));
+  --accent-contrast:#111113;
+  --warm:#FF9F0A;
+  --warm-soft:color-mix(in srgb,var(--warm) 16%,var(--surface));
+  --danger:#FF453A;
   --focus:#3CEFA2;
   --violet:#AC9FFF;
-  --violet-soft:#2A2460;
+  --violet-soft:color-mix(in srgb,var(--violet) 18%,var(--surface));
   --blue:#72AAFF;
-  --blue-soft:#172B52;
+  --blue-soft:color-mix(in srgb,var(--blue) 18%,var(--surface));
   --pink:#FF7E9E;
-  --pink-soft:#3B1832;
+  --pink-soft:color-mix(in srgb,var(--pink) 18%,var(--surface));
   --amber:#FFC94D;
-  --amber-soft:#382D14;
-  --shadow-sm:0 1px 2px rgba(0,0,0,.35);
-  --shadow:0 1px 2px rgba(0,0,0,.35), 0 16px 34px -22px rgba(0,0,0,.9);
+  --amber-soft:color-mix(in srgb,var(--amber) 16%,var(--surface));
+  --shadow-sm:0 1px 2px rgba(0,0,0,.3);
+  --shadow:0 1px 2px rgba(0,0,0,.3), 0 16px 34px -22px rgba(0,0,0,.9);
 }
 
 *,*::before,*::after{box-sizing:border-box}
