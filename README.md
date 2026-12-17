@@ -70,7 +70,8 @@ index.html                      a tela: cenário, opções, resultado e pandemia
 frontend/
   css/styles.css                todo o visual (identidade Financial Experts)
   img/                          logos, favicon e a Laura (laura.webp, já sem
-                                fundo; Laura.jpg é a original)
+                                fundo; Laura.jpg é a original), e a imagem da prévia
+                                do link no WhatsApp (link-laura.jpg)
   js/format.js                  formatação de dinheiro e leitura do que foi digitado
   js/icons.js                   os desenhos dos ícones e o quadrinho colorido de cada opção
   js/simulation.js              o estado da simulação e as regras de combinação

@@ -327,7 +327,7 @@ input{font:inherit}
 .meter.is-full .meter__used{color:var(--warm)}
 .meter.is-full .meter__ico .ico{animation:ico-shake .5s ease}
 
-.optlist{display:grid;gap:12px}
+.optlist{display:grid;grid-template-columns:minmax(0,1fr);gap:12px}
 .optcard{position:relative;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow-sm);transition:border-color .15s,background .15s,box-shadow .2s}
 @media (hover:hover){.optcard:hover{border-color:var(--line-strong);box-shadow:var(--shadow)}}
 /* depois do :hover de propósito (mesma especificidade): escolhida continua
