@@ -6,12 +6,12 @@
   --surface-2:#F9F8FA;
   --ink:#272259;
   --ink-soft:#57537E;
-  --muted:#827F9F;
+  --muted:#656285;
   --line:#DCDCE4;
   --line-strong:#BEBDCD;
   --accent:#2FE39A;
   --accent-hover:#28C183;
-  --accent-ink:#21867A;
+  --accent-ink:#1B6F65;
   --accent-soft:#DFF7EC;
   --accent-contrast:#151238;
   --warm:#D97B2B;
@@ -379,6 +379,8 @@ input{font:inherit}
 .investbox__label{font-weight:500;font-size:14.5px}
 .investbox__input{width:190px;background:var(--surface)}
 .investbox__input input{padding:9px 0;font-size:15px;text-align:right;font-variant-numeric:tabular-nums}
+/* no toque, 16px: com menos, o iPhone amplia a tela sozinho ao tocar no campo */
+@media (pointer:coarse){.investbox__input input{font-size:16px}}
 
 /* o trilho se pinta até o ponto escolhido (--p, calculado no options.js) */
 .range{-webkit-appearance:none;appearance:none;display:block;width:100%;height:6px;margin:20px 0 0;border-radius:999px;background:linear-gradient(90deg,var(--accent-ink) var(--p,0%),color-mix(in srgb,var(--line-strong) 60%,transparent) var(--p,0%));cursor:pointer}
