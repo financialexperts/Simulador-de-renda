@@ -7,6 +7,8 @@ Simulação em que o aluno escolhe como a Laura vai gerar renda, com R$ 30.000 d
 
 Não tem build, instalação nem banco de dados: é `index.html` + alguns arquivos `.js` e `.css` estáticos, na identidade visual da Financial Experts. Para rodar, basta abrir o `index.html` no navegador (ou publicar a pasta no GitHub Pages).
 
+No topo da página fica o botão **Acessar outros sistemas**, que leva para a página com todos os sistemas da Financial Experts (https://financialexperts.github.io/). Na tela estreita ele encurta para "Outros sistemas". O visual dele é o `frontend/css/outros-sistemas.css`, uma cópia idêntica em todos os sistemas.
+
 ---
 
 ## O caminho do aluno
@@ -69,6 +71,7 @@ A Opção 3 depois da pandemia fica **negativa**, porque o que era rendimento vi
 index.html                      a tela: cenário, opções, resultado e pandemia
 frontend/
   css/styles.css                todo o visual (identidade Financial Experts)
+  css/outros-sistemas.css       o botão Acessar outros sistemas (o mesmo em todos)
   img/                          logos, favicon e a Laura (laura.webp, já sem
                                 fundo; Laura.jpg é a original), e a imagem da prévia
                                 do link no WhatsApp (link-laura.jpg)
